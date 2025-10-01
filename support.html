@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>支援與幫助 - WhatToBuy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        h2 {
+            color: #667eea;
+            margin: 40px 0 20px 0;
+            font-size: 1.8em;
+        }
+
+        h3 {
+            color: #764ba2;
+            margin: 30px 0 15px 0;
+            font-size: 1.4em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul, ol {
+            margin: 15px 0 15px 30px;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .faq-item {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .faq-answer {
+            color: #555;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .contact-box p {
+            color: white;
+            opacity: 0.9;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+
+        .version-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            h3 {
+                font-size: 1.2em;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>支援與幫助</h1>
+            <p>使用指南與常見問題</p>
+            <p><span class="version-badge">版本 1.0</span></p>
+        </div>
+
+        <h2>快速開始</h2>
+        <p>歡迎使用 WhatToBuy！讓我們帶您快速了解如何使用這個應用程式。</p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">1️⃣</div>
+                <div class="feature-title">建立旅程</div>
+                <p style="color: #666;">在「旅程安排」頁面點擊 + 號，輸入旅程名稱、目的地和日期</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">2️⃣</div>
+                <div class="feature-title">規劃行程</div>
+                <p style="color: #666;">點進旅程，為每一天新增行程地點，記錄時間和備註</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">3️⃣</div>
+                <div class="feature-title">建立清單</div>
+                <p style="color: #666;">在「待買清單」新增購物項目，設定類型和推薦地點</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">4️⃣</div>
+                <div class="feature-title">關聯購物</div>
+                <p style="color: #666;">在行程詳情頁添加要在該地點購買的物品</p>
+            </div>
+        </div>
+
+        <h2>功能說明</h2>
+
+        <h3>📅 旅程管理</h3>
+        <p><strong>如何建立旅程：</strong></p>
+        <ol>
+            <li>點擊「旅程安排」標籤頁</li>
+            <li>點擊右上角的 + 按鈕</li>
+            <li>輸入旅程名稱（例如：日本關西自由行）</li>
+            <li>輸入目的地（例如：東京，系統會自動轉為「日本 東京」）</li>
+            <li>選擇出發日期和返回日期</li>
+            <li>點擊「儲存」</li>
+        </ol>
+
+        <p><strong>編輯與刪除：</strong></p>
+        <ul>
+            <li>向左滑動旅程可以看到「編輯」和「刪除」選項</li>
+            <li>刪除旅程會同時刪除該旅程的所有行程安排</li>
+        </ul>
+
+        <h3>🗓️ 行程規劃</h3>
+        <p><strong>新增行程：</strong></p>
+        <ol>
+            <li>點進一個旅程</li>
+            <li>點擊右上角的 + 按鈕</li>
+            <li>輸入地點名稱（會自動顯示地圖搜尋建議）</li>
+            <li>從建議列表選擇地點，或直接使用輸入的名稱</li>
+            <li>選擇開始和結束時間（可選）</li>
+            <li>添加備註（可選）</li>
+            <li>點擊「儲存」</li>
+        </ol>
+
+        <p><strong>管理行程：</strong></p>
+        <ul>
+            <li>點擊行程項目查看詳細資訊</li>
+            <li>長按拖曳可以重新排序</li>
+            <li>長按行程項目可以移動到其他日期</li>
+            <li>在詳情頁點擊「在 Google Maps 中導航」可以開啟地圖導航</li>
+        </ul>
+
+        <h3>🛍️ 購物清單</h3>
+        <p><strong>新增購物項目：</strong></p>
+        <ol>
+            <li>點擊「待買清單」標籤頁</li>
+            <li>點擊右上角的 + 按鈕</li>
+            <li>輸入商品名稱</li>
+            <li>選擇購買類型（自己買/幫別人買）</li>
+            <li>輸入品牌和類型</li>
+            <li>系統會根據目的地推薦購買地點</li>
+            <li>可以拍照記錄參考圖片</li>
+            <li>點擊「儲存」</li>
+        </ol>
+
+        <p><strong>標記購買狀態：</strong></p>
+        <ul>
+            <li>在清單中點擊商品左側的圓圈可以快速標記為已購買</li>
+            <li>在行程詳情頁點擊購物項目可以切換購買狀態</li>
+            <li>向左滑動可以看到標記選項</li>
+            <li>購買後可以拍照記錄實際商品</li>
+        </ul>
+
+        <h3>🔗 行程與購物關聯</h3>
+        <p><strong>關聯購物項目到行程：</strong></p>
+        <ol>
+            <li>點進一個行程項目查看詳情</li>
+            <li>點擊「+ 添加購物項目」按鈕</li>
+            <li>從列表中選擇要在這裡購買的商品</li>
+            <li>商品會顯示在「在這裡購買的物品」區域</li>
+        </ol>
+
+        <p><strong>快速標記購買：</strong></p>
+        <ul>
+            <li>在行程詳情頁，直接點擊購物項目可以快速切換購買狀態</li>
+            <li>向左滑動可以標記為已買/未買</li>
+            <li>向右滑動可以移除關聯（不會刪除商品本身）</li>
+            <li>標記的狀態會即時同步到待買清單</li>
+        </ul>
+
+        <h3>👥 委託人管理</h3>
+        <p><strong>新增委託人：</strong></p>
+        <ol>
+            <li>點擊「委託人」標籤頁</li>
+            <li>點擊右上角的 + 按鈕</li>
+            <li>輸入委託人姓名</li>
+            <li>選擇聯絡方式類型（LINE、電話、WhatsApp 等）</li>
+            <li>輸入聯絡資訊（如 LINE ID）</li>
+            <li>可以添加備註和照片</li>
+        </ol>
+
+        <p><strong>聯絡委託人：</strong></p>
+        <ul>
+            <li>點進委託人詳情頁</li>
+            <li>點擊聯絡方式按鈕會直接開啟對應的通訊應用程式</li>
+            <li>對於 LINE，系統會複製 LINE ID 並提示你在 LINE 中搜尋</li>
+        </ul>
+
+        <h2>常見問題</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 我的資料會被上傳到雲端嗎？</div>
+            <div class="faq-answer">A: 不會。所有資料都儲存在您的設備本機，我們不會收集或上傳任何資料。如果您啟用了 iCloud 備份，資料會透過 Apple 的系統備份到您的 iCloud。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何備份我的資料？</div>
+            <div class="faq-answer">A: 您可以使用 iOS 的設備備份功能（透過 iCloud 或 iTunes/Finder）來備份應用程式資料。目前應用程式內不提供資料匯出功能。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 換新手機後，資料可以轉移嗎？</div>
+            <div class="faq-answer">A: 可以。如果您使用 iCloud 備份或 iTunes/Finder 備份，在新設備上還原備份時，應用程式資料會一併還原。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 為什麼點擊 LINE 聯絡方式沒有直接開啟對話？</div>
+            <div class="faq-answer">A: LINE 官方沒有提供公開的 URL scheme 可以直接開啟特定用戶的對話。系統會自動複製 LINE ID 到剪貼簿，並開啟 LINE app，您需要手動在 LINE 中搜尋該 ID。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 地點搜尋沒有顯示建議怎麼辦？</div>
+            <div class="faq-answer">A: 地點搜尋需要網路連線。請確保您的設備已連接網路，並且在 iOS 設定中允許應用程式使用網路。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 可以同時管理多個旅程嗎？</div>
+            <div class="faq-answer">A: 可以。您可以建立任意數量的旅程，系統會自動為每個旅程獨立管理行程和購物清單。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 照片會佔用很多空間嗎？</div>
+            <div class="faq-answer">A: 應用程式會適當壓縮照片以節省空間。您可以定期刪除不需要的照片或已完成的旅程來釋放空間。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何刪除整個旅程的資料？</div>
+            <div class="faq-answer">A: 在旅程列表頁面，向左滑動旅程，點擊「刪除」。這會刪除該旅程及其所有相關的行程安排。購物清單和委託人資料不會受影響。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 應用程式需要哪些權限？</div>
+            <div class="faq-answer">A: 應用程式只會在需要時請求權限：
+                <ul style="margin-top: 10px;">
+                    <li>相機：用於拍攝商品照片</li>
+                    <li>照片庫：用於選擇照片</li>
+                    <li>網路：用於地圖搜尋功能</li>
+                </ul>
+                您可以隨時在 iOS 設定中管理這些權限。
+            </div>
+        </div>
+
+        <h2>使用技巧</h2>
+
+        <h3>💡 提升效率的小訣竅</h3>
+        <ul>
+            <li><strong>提前規劃：</strong>出發前先建立旅程和行程，到達時直接查看清單</li>
+            <li><strong>善用照片：</strong>拍攝商品照片可以避免買錯，也方便與委託人確認</li>
+            <li><strong>即時更新：</strong>買完立即標記，避免重複購買或遺漏</li>
+            <li><strong>分類管理：</strong>使用購買類型篩選，分別查看自己要買和幫別人買的商品</li>
+            <li><strong>關聯行程：</strong>將購物項目關聯到行程，到達地點時直接查看要買什麼</li>
+            <li><strong>備註提醒：</strong>在備註中記錄重要資訊，如價格範圍、顏色尺寸等</li>
+        </ul>
+
+        <h3>🎯 最佳實踐</h3>
+        <ul>
+            <li>為每個旅程設定清楚的名稱和日期，方便日後查找</li>
+            <li>行程安排按時間順序排列，規劃更有條理</li>
+            <li>購物清單中記錄品牌和類型，避免混淆</li>
+            <li>定期清理已完成的旅程，保持應用程式整潔</li>
+            <li>重要的委託人資訊可以拍照備份，避免遺失</li>
+        </ul>
+
+        <h2>系統需求</h2>
+        <ul>
+            <li><strong>作業系統：</strong>iOS 13.0 或更新版本</li>
+            <li><strong>設備：</strong>iPhone（建議 iPhone 8 或更新機型）</li>
+            <li><strong>儲存空間：</strong>約 50 MB（不含照片）</li>
+            <li><strong>網路：</strong>地圖搜尋功能需要網路連線</li>
+        </ul>
+
+        <h2>更新日誌</h2>
+
+        <h3>版本 1.0（2025 年 1 月）</h3>
+        <ul>
+            <li>🎉 首次發布</li>
+            <li>✨ 旅程管理功能</li>
+            <li>✨ 每日行程規劃</li>
+            <li>✨ 購物清單管理</li>
+            <li>✨ 委託人管理</li>
+            <li>✨ 行程與購物關聯</li>
+            <li>✨ Google Maps 導航整合</li>
+            <li>✨ 照片記錄功能</li>
+        </ul>
+
+        <div class="contact-box">
+            <h3>需要更多協助？</h3>
+            <p>如果您有任何問題、建議或回饋，歡迎透過 App Store 評論與我們聯繫。</p>
+            <p style="margin-top: 20px;">我們會持續改進應用程式，感謝您的支持！</p>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="back-btn">← 返回首頁</a>
+        </div>
+
+        <footer>
+            <p>© 2025 WeihuaChao. All rights reserved.</p>
+            <p><a href="index.html" style="color: #999;">首頁</a> | <a href="privacy.html" style="color: #999;">隱私權政策</a></p>
+        </footer>
+    </div>
+</body>
+</html>
